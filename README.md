@@ -44,3 +44,6 @@ This page acts as your concise mission control for the data job market. It showc
 
 This updated dashboard (Version 2.0) showcases Power BI's ability to transform extensive job posting data into a powerful, streamlined tool for career analysis. It empowers **Job Seekers, Job Transitioners, and Job Swappers** by allowing them to filter and explore essential market insights efficiently on a single page, helping them make informed decisions about their next career move.
 
+## Version-1 of the Dashboard
+> <a href="https://github.com/constantaryan/Data_Jobs_Dashboard" target="_blank">Visit Version-1 of the Dashboard</a>
+
